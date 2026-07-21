@@ -10,5 +10,5 @@ By completing this project, I will demonstrate my understanding of:
 -Paragraphs
 -Lists
 -Links 
--Image 
+-Images
 -GIT and Github
